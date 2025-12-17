@@ -1,6 +1,6 @@
 # MCP 翻译服务
 
-基于小牛翻译（Niutrans）API 的 MCP Provider，提供文字翻译工具和语种目录资源，方便在 Cursor/mcp-cli 等客户端中引用。
+基于小牛翻译（NiuTrans）API 的 MCP Provider，提供文字翻译工具和语种目录资源，方便在 Cursor/mcp-cli 等客户端中引用。
 
 ## 快速开始
 
@@ -120,5 +120,5 @@ E:\MCP
 └── README.md
 ```
 
-发布后，用户只需设置 Niutrans API Key，即可通过 `mcp-translation-text` 直接加载该 Provider。
+发布后，用户只需设置 NiuTrans API Key，即可通过 `mcp-translation-text` 直接加载该 Provider。
 

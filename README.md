@@ -14,6 +14,18 @@ uv tool install mcp-translation-text
 
 - `NIUTRANS_API_KEY`（必填）：小牛翻译开放平台提供的 API Key,可免费使用, 请登录后获取:https://niutrans.com/cloud/account_info/info
 
+## 计费说明
+
+本服务使用小牛翻译的文本翻译 API，计费规则如下：
+
+| 项目 | 说明 |
+|------|------|
+| 计费单位 | 2000 字符 = 1 积分 |
+| 免费额度 | 每天免费赠送 **100 积分** |
+| 每日可翻译 | 约 **20 万字符**（免费额度） |
+
+> 💡 **提示**：每日免费赠送的 100 积分足够日常使用，超出部分可在[小牛翻译开放平台](https://niutrans.com/price)充值购买。
+
 ## MCP 客户端配置示例
 
 若通过 `uv tool install` 安装，可在 `mcp.json` 中写：

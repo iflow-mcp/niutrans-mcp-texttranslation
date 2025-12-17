@@ -438,7 +438,7 @@ cli = [
 
 [[package]]
 name = "mcp-translation-text"
-version = "1.0.6"
+version = "1.0.7"
 source = { editable = "." }
 dependencies = [
     { name = "mcp", extra = ["cli"] },

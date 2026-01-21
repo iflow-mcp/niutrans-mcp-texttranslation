@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-translation-text"
+name = "iflow-mcp_niutrans_mcp-translation-text"
 version = "1.0.7"
 description = "MCP provider wrapping the Niutrans translation API"
 authors = [{ name = "Niutrans", email = "tianfengning@niutrans.com" }]
@@ -27,7 +27,7 @@ dependencies = [
 dev = ["uv"]
 
 [project.scripts]
-mcp-translation-text = "translation_server:main"
+iflow-mcp-niutrans-mcp-translation-text = "translation_server:main"
 
 [project.urls]
 Homepage = "https://niutrans.com"
